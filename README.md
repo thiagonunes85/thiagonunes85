@@ -44,13 +44,13 @@ Da bancada de eletrônica à engenharia de agentes de IA — atuo em Goiânia-GO
 **IA, Agentes, Automações & Broadcast**
 
 ![AI Agents](https://img.shields.io/badge/AI_Agents_%26_Multi--Agent-001E40?style=flat-square&logo=openai&logoColor=4099FF)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol_(MCP)-001E40?style=flat-square&logo=modelcontextprotocol&logoColor=4099FF)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol_%28MCP%29-001E40?style=flat-square&logo=modelcontextprotocol&logoColor=4099FF)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot_%26_Git_IA-001E40?style=flat-square&logo=githubcopilot&logoColor=4099FF)
 ![Claude](https://img.shields.io/badge/Claude_Workflows-001E40?style=flat-square&logo=anthropic&logoColor=D97757)
 ![Gemini](https://img.shields.io/badge/Gemini_API-001E40?style=flat-square&logo=googlegemini&logoColor=4099FF)
 ![LangChain](https://img.shields.io/badge/LangChain_%26_RAG-001E40?style=flat-square&logo=langchain&logoColor=4099FF)
 ![n8n](https://img.shields.io/badge/n8n_Workflows-001E40?style=flat-square&logo=n8n&logoColor=EA4B71)
-![Ollama](https://img.shields.io/badge/Ollama_(Local_LLMs)-001E40?style=flat-square&logo=ollama&logoColor=FFFFFF)
+![Ollama](https://img.shields.io/badge/Ollama_%28Local_LLMs%29-001E40?style=flat-square&logo=ollama&logoColor=FFFFFF)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-001E40?style=flat-square&logo=huggingface&logoColor=FFD21E)
 ![Zabbix](https://img.shields.io/badge/Zabbix-001E40?style=flat-square&logo=zabbix&logoColor=D40000)
 ![DTV+](https://img.shields.io/badge/DTV%2B_%26_MPEG--DASH-001E40?style=flat-square&logo=webrtc&logoColor=4099FF)
